@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="230" viewBox="0 0 1200 230" role="img">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#0B1220"/><stop offset="1" stop-color="#111A2E"/>
+  </linearGradient>
+  <linearGradient id="acc" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#38BDF8"/><stop offset="1" stop-color="#A78BFA"/>
+  </linearGradient>
+  
+</defs>
+<style>
+  .t{font-family:'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif;fill:#E6EDF7}
+  .m{font-family:'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif;fill:#9AA8C1}
+  .d{font-family:'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif;fill:#6B7A96}
+  .c{font-family:'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace}
+</style>
+<rect x="0.5" y="0.5" width="1199" height="229" rx="16" fill="url(#bg)" stroke="#22304D"/><rect x="38.0" y="42" width="196" height="146" rx="14" fill="#0B1220" stroke="#38BDF8" stroke-opacity="0.55"/><text x="58.0" y="74" class="c" font-size="13" fill="#38BDF8">01</text><text x="58.0" y="108" class="t" font-size="22" font-weight="700">Frame</text><text x="58.0" y="140" class="m" font-size="14.5">Problem, metric,</text><text x="58.0" y="162" class="m" font-size="14.5">constraints</text><line x1="240.0" y1="115" x2="262.0" y2="115" stroke="#9AA8C1" stroke-width="2"/><path d="M260.0,109 L268.0,115 L260.0,121 Z" fill="#9AA8C1"/><rect x="270.0" y="42" width="196" height="146" rx="14" fill="#0B1220" stroke="#38BDF8" stroke-opacity="0.55"/><text x="290.0" y="74" class="c" font-size="13" fill="#38BDF8">02</text><text x="290.0" y="108" class="t" font-size="22" font-weight="700">Data</text><text x="290.0" y="140" class="m" font-size="14.5">Prep, features,</text><text x="290.0" y="162" class="m" font-size="14.5">EDA</text><line x1="472.0" y1="115" x2="494.0" y2="115" stroke="#9AA8C1" stroke-width="2"/><path d="M492.0,109 L500.0,115 L492.0,121 Z" fill="#9AA8C1"/><rect x="502.0" y="42" width="196" height="146" rx="14" fill="#0B1220" stroke="#A78BFA" stroke-opacity="0.55"/><text x="522.0" y="74" class="c" font-size="13" fill="#A78BFA">03</text><text x="522.0" y="108" class="t" font-size="22" font-weight="700">Model</text><text x="522.0" y="140" class="m" font-size="14.5">Train, tune,</text><text x="522.0" y="162" class="m" font-size="14.5">explain</text><line x1="704.0" y1="115" x2="726.0" y2="115" stroke="#9AA8C1" stroke-width="2"/><path d="M724.0,109 L732.0,115 L724.0,121 Z" fill="#9AA8C1"/><rect x="734.0" y="42" width="196" height="146" rx="14" fill="#0B1220" stroke="#A78BFA" stroke-opacity="0.55"/><text x="754.0" y="74" class="c" font-size="13" fill="#A78BFA">04</text><text x="754.0" y="108" class="t" font-size="22" font-weight="700">Evaluate</text><text x="754.0" y="140" class="m" font-size="14.5">Accuracy, fairness,</text><text x="754.0" y="162" class="m" font-size="14.5">load tests</text><line x1="936.0" y1="115" x2="958.0" y2="115" stroke="#9AA8C1" stroke-width="2"/><path d="M956.0,109 L964.0,115 L956.0,121 Z" fill="#9AA8C1"/><rect x="966.0" y="42" width="196" height="146" rx="14" fill="#0B1220" stroke="#34D399" stroke-opacity="0.55"/><text x="986.0" y="74" class="c" font-size="13" fill="#34D399">05</text><text x="986.0" y="108" class="t" font-size="22" font-weight="700">Ship</text><text x="986.0" y="140" class="m" font-size="14.5">FastAPI, React,</text><text x="986.0" y="162" class="m" font-size="14.5">Docker, CI</text>
+</svg>

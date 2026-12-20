@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="330" viewBox="0 0 600 330" role="img">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#0B1220"/><stop offset="1" stop-color="#111A2E"/>
+  </linearGradient>
+  <linearGradient id="acc" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#38BDF8"/><stop offset="1" stop-color="#A78BFA"/>
+  </linearGradient>
+  
+</defs>
+<style>
+  .t{font-family:'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif;fill:#E6EDF7}
+  .m{font-family:'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif;fill:#9AA8C1}
+  .d{font-family:'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif;fill:#6B7A96}
+  .c{font-family:'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace}
+</style>
+<rect x="0.5" y="0.5" width="599" height="329" rx="16" fill="url(#bg)" stroke="#22304D"/>
+<rect x="0.5" y="0.5" width="6" height="329" rx="3" fill="#34D399"/>
+<text x="32" y="48" class="c" font-size="12.5" fill="#34D399" letter-spacing="1.5">REINFORCEMENT LEARNING · FAIRNESS</text>
+<text x="32" y="88" class="t" font-size="27" font-weight="700">FairRL</text>
+<text x="32" y="132" class="m" font-size="15.5">Fairness-constrained Double DQN for loan approval,</text><text x="32" y="156" class="m" font-size="15.5">with fairness-prioritized replay, curriculum learning</text><text x="32" y="180" class="m" font-size="15.5">and Integrated Gradients for bias attribution.</text>
+<rect x="32" y="200" width="536" height="1" fill="#22304D"/>
+<text x="32" y="238" class="t" font-size="26" font-weight="700" fill="#34D399" style="fill:#34D399">−95%</text>
+<text x="122" y="237" class="m" font-size="14">demographic-parity gap (UCI Adult)</text>
+<rect x="32" y="270" width="63" height="26" rx="13.0" fill="#34D399" fill-opacity="0.12" stroke="#34D399" stroke-opacity="0.45"/><text x="63.5" y="287.5" text-anchor="middle" class="t" font-size="12.5" font-weight="500">Python</text><rect x="103" y="270" width="70" height="26" rx="13.0" fill="#34D399" fill-opacity="0.12" stroke="#34D399" stroke-opacity="0.45"/><text x="138.0" y="287.5" text-anchor="middle" class="t" font-size="12.5" font-weight="500">PyTorch</text><rect x="181" y="270" width="92" height="26" rx="13.0" fill="#34D399" fill-opacity="0.12" stroke="#34D399" stroke-opacity="0.45"/><text x="227.0" y="287.5" text-anchor="middle" class="t" font-size="12.5" font-weight="500">Double DQN</text><rect x="281" y="270" width="41" height="26" rx="13.0" fill="#34D399" fill-opacity="0.12" stroke="#34D399" stroke-opacity="0.45"/><text x="301.5" y="287.5" text-anchor="middle" class="t" font-size="12.5" font-weight="500">XAI</text>
+<text x="572" y="48" text-anchor="end" class="d" font-size="18">↗</text>
+</svg>
